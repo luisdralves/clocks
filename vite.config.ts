@@ -128,9 +128,6 @@ export const config = defineConfig(({ mode }) => {
 
   return {
     plugins: [react(), moveClockPages(), generateSitemap(env.VITE_SITE_URL)],
-    server: {
-      allowedHosts: true,
-    },
     build: {
       rollupOptions: {
         input: {
